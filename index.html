@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catálogo de Filmes · Semana da Consciência Negra · SESI 407</title>
+<meta name="description" content="Catálogo de filmes para a Semana da Consciência Negra do Centro Educacional SESI 407: sinopse, duração, classificação, público-alvo e justificativa pedagógica.">
+<meta name="theme-color" content="#0f0b08">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Catálogo de Filmes · Semana da Consciência Negra">
+<meta property="og:description" content="Centro Educacional SESI 407 · 11 filmes com sinopse, classificação, público-alvo e justificativa pedagógica. Escolha o filme da sua turma.">
+<meta property="og:image" content="https://oed-sesi.github.io/catalogo-filmes-consciencia-negra/og.jpg">
+<meta property="og:url" content="https://oed-sesi.github.io/catalogo-filmes-consciencia-negra/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0f0b08; --bg2:#17110c; --card:#1d1610; --card2:#251c14; --line:#3a2c1f;
+  --text:#f4ead8; --muted:#b9a98f; --gold:#e8b04a; --terra:#c2553a; --green:#3f8f5a;
+  --r:18px; --shadow:0 18px 40px -18px rgba(0,0,0,.7);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+
+/* faixa decorativa inspirada em padrões têxteis africanos */
+.band{height:12px;background:
+  repeating-linear-gradient(90deg,var(--gold) 0 24px,var(--terra) 24px 36px,#111 36px 42px,var(--green) 42px 60px,#111 60px 66px)}
+.band.thin{height:6px;opacity:.85}
+
+/* ---------- HERO ---------- */
+header.hero{position:relative;padding:44px 0 34px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-40% -20% auto;height:520px;z-index:-1;
+  background:radial-gradient(closest-side,rgba(232,176,74,.22),transparent 70%),radial-gradient(closest-side at 80% 60%,rgba(194,85,58,.20),transparent 70%);
+  animation:glow 14s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate3d(6%,8%,0) scale(1.1)}}
+.school{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;
+  padding:6px 12px;border:1px solid rgba(232,176,74,.35);border-radius:999px;background:rgba(232,176,74,.07)}
+.hero h1{font-size:clamp(2rem,6.5vw,3.6rem);line-height:1.05;margin:18px 0 10px;letter-spacing:-.02em;font-weight:800}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),#f1d08b 45%,var(--terra));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--muted);max-width:640px;font-size:clamp(.98rem,2.6vw,1.12rem)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:14px;font-weight:700;text-decoration:none;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s;min-height:48px}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#d8923a);color:#1b1209;box-shadow:0 10px 30px -10px rgba(232,176,74,.6)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px -10px rgba(232,176,74,.8)}
+.btn-ghost{border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.btn svg{width:20px;height:20px;flex:none}
+.hint{font-size:.85rem;color:var(--muted);display:flex;gap:6px;align-items:flex-start;margin-top:12px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:110px}
+.stat b{display:block;font-size:1.35rem;color:var(--gold);line-height:1.1}
+.stat small{color:var(--muted);font-size:.78rem}
+
+/* ---------- FILTROS ---------- */
+.filters{position:sticky;top:0;z-index:20;background:rgba(15,11,8,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 0}
+.search{position:relative}
+.search input{width:100%;padding:13px 44px 13px 44px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:16px;transition:border-color .2s,box-shadow .2s}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(232,176,74,.15)}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.search .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:10px;color:var(--muted);display:none}
+.search .clear.show{display:grid;place-items:center}
+.chip-groups{display:flex;gap:16px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+.chip-groups::-webkit-scrollbar{display:none}
+.group{display:flex;gap:6px;align-items:center;flex:none}
+.group>span{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-right:2px;white-space:nowrap}
+.chip{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:.86rem;white-space:nowrap;transition:all .2s var(--ease);min-height:36px}
+.chip:hover{border-color:#5a4632}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1b1209;border-color:var(--gold);font-weight:700}
+.result-line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 12px;color:var(--muted);font-size:.9rem}
+.result-line button{color:var(--gold);font-weight:600;font-size:.88rem;padding:6px 4px}
+
+/* ---------- GRID ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;padding-bottom:40px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-align:left;
+  box-shadow:var(--shadow);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s;
+  opacity:0;transform:translateY(24px)}
+.card.in{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .6s var(--ease),border-color .35s,box-shadow .35s}
+.card.in:hover{transform:translateY(-6px);border-color:rgba(232,176,74,.5);box-shadow:0 26px 50px -20px rgba(0,0,0,.85)}
+.card.hide{display:none}
+.poster{position:relative;aspect-ratio:2/3;overflow:hidden;background:#000}
+.poster img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.card:hover .poster img{transform:scale(1.05)}
+.poster::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(15,11,8,.95))}
+.rating{position:absolute;top:10px;left:10px;z-index:2;min-width:38px;height:38px;padding:0 8px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.r-L{background:#0a9a47}.r-10{background:#0d6fb8}.r-12{background:#e3b500;color:#111}.r-14{background:#e07a12}.r-16{background:#d0201b}.r-18{background:#111;border:1px solid #444}
+.r-L::after{content:""}
+.ribbon{position:absolute;top:26px;right:-44px;width:180px;text-align:center;z-index:2;transform:rotate(45deg);background:var(--gold);color:#1b1209;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 0;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.poster .dur{position:absolute;bottom:10px;right:10px;z-index:2;font-size:.8rem;font-weight:700;background:rgba(0,0,0,.6);padding:4px 9px;border-radius:8px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.08rem;line-height:1.25}
+.genre{font-size:.82rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tag{font-size:.72rem;font-weight:700;padding:4px 9px;border-radius:999px;border:1px solid}
+.t-ini{color:#8fd3a6;border-color:rgba(143,211,166,.4);background:rgba(143,211,166,.08)}
+.t-fin{color:#f1c56f;border-color:rgba(241,197,111,.4);background:rgba(241,197,111,.08)}
+.t-em{color:#f29a7f;border-color:rgba(242,154,127,.4);background:rgba(242,154,127,.08)}
+.card .syn{font-size:.88rem;color:#d8cbb4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{margin-top:auto;padding-top:8px;color:var(--gold);font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:6px}
+.more svg{width:16px;height:16px;transition:transform .25s}
+.card:hover .more svg{transform:translateX(4px)}
+.card .stretch{position:absolute;inset:0;z-index:3;border-radius:var(--r)}
+.empty{display:none;text-align:center;padding:60px 10px;color:var(--muted)}
+.empty.show{display:block}
+
+/* ---------- MODAL ---------- */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(5,3,2,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.overlay.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:60;left:50%;top:50%;width:min(940px,calc(100% - 40px));max-height:calc(100vh - 60px);overflow:auto;overscroll-behavior:contain;
+  background:var(--bg2);border:1px solid var(--line);border-radius:24px;box-shadow:0 40px 80px -20px rgba(0,0,0,.9);
+  transform:translate(-50%,-46%) scale(.96);opacity:0;pointer-events:none;transition:transform .4s var(--ease),opacity .3s}
+.sheet.open{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.sheet-head{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;gap:8px;padding:12px 12px 0;pointer-events:none}
+.sheet-head button{pointer-events:auto;width:42px;height:42px;border-radius:12px;background:rgba(15,11,8,.8);border:1px solid var(--line);display:grid;place-items:center}
+.sheet-head svg{width:20px;height:20px}
+.grab{display:none}
+.detail{display:grid;grid-template-columns:260px 1fr;gap:26px;padding:0 28px 28px;margin-top:-30px}
+.detail .dposter{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:2/3;background:#000;align-self:start;position:sticky;top:20px}
+.detail .dposter img{width:100%;height:100%;object-fit:cover}
+.detail h2{font-size:clamp(1.4rem,4.5vw,2rem);line-height:1.15;margin:30px 0 6px;padding-right:90px}
+.best{display:inline-flex;align-items:center;gap:6px;background:rgba(232,176,74,.14);color:var(--gold);border:1px solid rgba(232,176,74,.4);border-radius:999px;font-size:.78rem;font-weight:800;padding:4px 11px;text-transform:uppercase;letter-spacing:.05em;margin-top:24px}
+.best + h2{margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 6px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.fact small{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+.fact b{font-size:.98rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fact .rating{position:static;min-width:30px;height:30px;font-size:.82rem;box-shadow:none}
+.fact em{font-style:normal;color:var(--muted);font-size:.8rem;font-weight:400;display:block;margin-top:2px}
+.sec{margin-top:20px}
+.sec h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.sec h4::after{content:"";flex:1;height:1px;background:var(--line)}
+.sec p{color:#e3d6bf}
+.audience{background:var(--card);border-left:4px solid var(--gold);padding:12px 14px;border-radius:0 12px 12px 0}
+.audience .tags{margin-bottom:8px}
+.points{list-style:none;display:grid;gap:8px}
+.points li{position:relative;padding:10px 12px 10px 40px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:#e8dcc6}
+.points li::before{content:"✓";position:absolute;left:12px;top:10px;width:20px;height:20px;border-radius:6px;background:rgba(63,143,90,.25);color:#8fd3a6;display:grid;place-items:center;font-size:.78rem;font-weight:800}
+.tip{background:linear-gradient(135deg,rgba(194,85,58,.18),rgba(232,176,74,.1));border:1px solid rgba(232,176,74,.35);border-radius:14px;padding:14px}
+.warn{background:rgba(224,122,18,.12);border:1px solid rgba(224,122,18,.45);color:#ffd2a6;border-radius:12px;padding:10px 12px;font-size:.9rem;margin-top:10px}
+.missing{color:#ffb38a;font-style:italic}
+.info-list{list-style:none;display:grid;gap:6px}
+.info-list li{display:flex;gap:10px;font-size:.93rem;padding:8px 0;border-bottom:1px dashed var(--line)}
+.info-list li span:first-child{color:var(--muted);min-width:150px}
+code.folder{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem;background:#0b0806;border:1px solid var(--line);padding:2px 8px;border-radius:7px;word-break:break-all}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn-wa{background:#1f9d55;color:#fff}
+.btn-wa:hover{transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;z-index:80;background:var(--text);color:#1b1209;padding:10px 16px;border-radius:12px;font-weight:700;font-size:.9rem;transition:all .3s var(--ease);pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- LEGENDA / RODAPÉ ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;padding:20px 0;color:var(--muted);font-size:.82rem}
+.legend .rating{position:static;min-width:28px;height:28px;font-size:.75rem;box-shadow:none}
+.legend div{display:flex;align-items:center;gap:6px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.85rem;text-align:center}
+footer strong{color:var(--text)}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:30;width:48px;height:48px;border-radius:14px;background:var(--gold);color:#1b1209;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.5);
+  transform:translateY(80px);opacity:0;transition:all .35s var(--ease)}
+.to-top.show{transform:none;opacity:1}
+.to-top svg{width:22px;height:22px}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:720px){
+  .wrap{padding:0 14px}
+  header.hero{padding:30px 0 24px}
+  .cta-row .btn{width:100%}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .body{padding:10px 11px 12px;gap:6px}
+  .card h3{font-size:.95rem}
+  .card .syn{display:none}
+  .genre{font-size:.75rem}
+  .tag{font-size:.64rem;padding:3px 7px}
+  .rating{min-width:32px;height:32px;font-size:.82rem;top:8px;left:8px}
+  .ribbon{font-size:.56rem;right:-52px;top:18px;width:170px}
+  .more{font-size:.82rem}
+  /* bottom sheet */
+  .sheet{left:0;right:0;top:auto;bottom:0;width:100%;max-height:92vh;border-radius:24px 24px 0 0;transform:translateY(100%);opacity:1;padding-bottom:env(safe-area-inset-bottom)}
+  .sheet.open{transform:translateY(0)}
+  .grab{display:block;width:44px;height:5px;border-radius:9px;background:#5a4632;margin:10px auto 0}
+  .sheet-head{padding:6px 10px 0}
+  .detail{grid-template-columns:1fr;padding:0 16px 24px;gap:0;margin-top:-40px}
+  .detail .dposter{position:relative;top:0;width:150px;margin:0 auto;border-radius:14px}
+  .detail h2{text-align:center;padding:0;margin-top:14px}
+  .detail h2 + .genre{text-align:center}
+  .best{display:flex;width:max-content;margin:14px auto 0}
+  .info-list li{flex-direction:column;gap:2px}
+  .info-list li span:first-child{min-width:0;font-size:.8rem}
+  .actions .btn{flex:1 1 100%}
+}
+@media (max-width:360px){.grid{gap:10px}.card h3{font-size:.88rem}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .card{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="band"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="school">✊🏿 Centro Educacional SESI 407</div>
+    <h1>Catálogo de Filmes<br><span>Semana da Consciência Negra</span></h1>
+    <p class="lead">Escolha o filme mais adequado à sua turma. Toque em um filme para ver a sinopse, a classificação indicativa, o público-alvo, a justificativa pedagógica e o nome da pasta no OneDrive.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" id="driveBtn" target="_blank" rel="noopener" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        Abrir pasta dos filmes (OneDrive)
+      </a>
+      <a class="btn btn-ghost" href="#catalogo">Ver catálogo ↓</a>
+    </div>
+    <p class="hint">🔐 <span>Se o OneDrive pedir login, entre com sua <strong>conta institucional</strong>. Cada filme está em uma pasta própria; o nome da pasta aparece nos detalhes de cada filme.</span></p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="band thin"></div>
+
+<nav class="filters" id="catalogo" aria-label="Filtros do catálogo">
+  <div class="wrap">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar filme ou tema (ex.: racismo, ciência)" aria-label="Buscar filmes" autocomplete="off">
+      <button class="clear" id="clearQ" aria-label="Limpar busca">✕</button>
+    </div>
+    <div class="chip-groups">
+      <div class="group" role="group" aria-label="Segmento">
+        <span>Segmento</span>
+        <button class="chip" data-f="seg" data-v="all" aria-pressed="true">Todos</button>
+        <button class="chip" data-f="seg" data-v="ini" aria-pressed="false">EF Anos Iniciais</button>
+        <button class="chip" data-f="seg" data-v="fin" aria-pressed="false">EF Anos Finais</button>
+        <button class="chip" data-f="seg" data-v="em" aria-pressed="false">Ensino Médio</button>
+      </div>
+      <div class="group" role="group" aria-label="Classificação">
+        <span>Classificação</span>
+        <button class="chip" data-f="cls" data-v="all" aria-pressed="true">Todas</button>
+        <button class="chip" data-f="cls" data-v="L" aria-pressed="false">Livre</button>
+        <button class="chip" data-f="cls" data-v="10" aria-pressed="false">10 anos</button>
+        <button class="chip" data-f="cls" data-v="14" aria-pressed="false">14 anos</button>
+        <button class="chip" data-f="cls" data-v="16" aria-pressed="false">16 anos</button>
+      </div>
+      <div class="group" role="group" aria-label="Duração">
+        <span>Duração</span>
+        <button class="chip" data-f="dur" data-v="all" aria-pressed="true">Qualquer</button>
+        <button class="chip" data-f="dur" data-v="short" aria-pressed="false">Curta (até 30 min)</button>
+        <button class="chip" data-f="dur" data-v="mid" aria-pressed="false">Até 1h45</button>
+        <button class="chip" data-f="dur" data-v="long" aria-pressed="false">Acima de 1h45</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="result-line"><span id="count" aria-live="polite"></span><button id="reset" hidden>Limpar filtros</button></div>
+  <section class="grid" id="grid" aria-label="Filmes"></section>
+  <div class="empty" id="empty">😕 Nenhum filme corresponde aos filtros escolhidos.<br><br><button class="btn btn-ghost" onclick="resetAll()">Limpar filtros</button></div>
+
+  <div class="legend" aria-label="Legenda da classificação indicativa">
+    <div><span class="rating r-L">L</span> Livre</div>
+    <div><span class="rating r-10">10</span> 10 anos</div>
+    <div><span class="rating r-14">14</span> 14 anos</div>
+    <div><span class="rating r-16">16</span> 16 anos</div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Centro Educacional SESI 407</strong> · Semana da Consciência Negra 2026</p>
+    <p style="margin-top:6px">A classificação indicativa e as indicações de público são orientações. Confira a adequação à sua turma antes da exibição.</p>
+    <p style="margin-top:6px">“Duração” é a informada no catálogo; “Arquivo na pasta” é o tempo real do vídeo disponível no OneDrive.</p>
+  </div>
+</footer>
+
+<div class="band"></div>
+
+<button class="to-top" id="toTop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<div class="overlay" id="overlay"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="grab"></div>
+  <div class="sheet-head">
+    <button id="dShare" aria-label="Copiar link deste filme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></button>
+    <button id="dClose" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="dBody"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   DADOS — extraídos exclusivamente do arquivo info_filmes.txt.
+   "fileMin" = duração real do vídeo na pasta do OneDrive (lida do arquivo).
+   Para editar um filme, altere apenas este bloco.
+   ===================================================================== */
+const DRIVE_URL = "https://sesisenaisp-my.sharepoint.com/:f:/r/personal/roberta_reis_sesisp_org_br/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Froberta_reis_sesisp_org_br%2FDocuments%2FSESI%20407%20-%20VILA%20IZABEL%2FCompartilhados%20em%202026%2FSemana%20da%20Consci%C3%AAncia%20Negra%2FCatalogo_de_Filmes&share=cgqF60zDsGRtTJ77p47MuuNoEgUDdDlprvghC6cWZqD2fwC8Jw";
+
+const FILMS = [
+{
+  id:"estrelas-alem-do-tempo", title:"Estrelas Além do Tempo", best:true,
+  genre:"Drama histórico e biográfico", duration:"2h09", durMin:129, fileMin:127,
+  rating:"10", ratingNote:"",
+  seg:["fin","em"], audience:"Ensino Fundamental – Anos Finais e Ensino Médio.",
+  synopsis:"Baseado em fatos reais, apresenta a trajetória de três mulheres negras que trabalharam na NASA durante a corrida espacial, enfrentando o racismo e a discriminação de gênero.",
+  justIntro:"É uma excelente oportunidade para:",
+  just:[
+    "Mostrar o protagonismo das mulheres negras na ciência, tecnologia, engenharia e matemática.",
+    "Discutir o racismo institucional.",
+    "Discutir a segregação racial.",
+    "Discutir a desigualdade de oportunidades."
+  ],
+  folder:"filme_Estrelas_além_do_tempo"
+},
+{
+  id:"menino-23", title:"Menino 23 – Infâncias Perdidas no Brasil",
+  genre:"Documentário histórico", duration:"79 min", durMin:79, fileMin:80,
+  rating:"10",
+  seg:["fin","em"], audience:"Ensino Médio e turmas dos anos finais do Ensino Fundamental, com mediação docente.",
+  segNote:{fin:"com mediação docente"},
+  synopsis:"Investiga um episódio real ocorrido na década de 1930, quando cinquenta meninos negros e mestiços foram retirados de um orfanato e levados para uma fazenda no interior de São Paulo, onde sofreram exploração e trabalho escravo.",
+  justIntro:"Uma das produções mais relevantes para compreender que o racismo e a discriminação racial fazem parte da história brasileira. Possibilita trabalhar:",
+  just:["Escravidão.","Eugenia.","Nazismo.","Desigualdade social.","Apagamento histórico."],
+  folder:"filme_Menino_23"
+},
+{
+  id:"marte-um", title:"Marte Um",
+  genre:"Drama brasileiro", year:"2022", origin:"Nacional", duration:"115 min", durMin:115, fileMin:115,
+  rating:"16",
+  seg:["em"], audience:"Ensino Médio, respeitando a classificação indicativa.",
+  warn:"Classificação indicativa de 16 anos: verifique a faixa etária da turma antes da exibição.",
+  synopsis:"Acompanha uma família negra da periferia de Contagem, em Minas Gerais, que tenta reconstruir seus sonhos e projetos de vida em meio às dificuldades econômicas e sociais. Deivid, o filho mais novo, sonha em ser astrofísico e participar de uma missão a Marte, enquanto enfrenta expectativas familiares e desafios relacionados à sua realidade.",
+  justIntro:"Permite discutir:",
+  just:[
+    "Representatividade negra no cinema.",
+    "Desigualdade social.",
+    "Racismo estrutural.",
+    "Juventude negra.",
+    "Sonhos e oportunidades.",
+    "É especialmente interessante por apresentar personagens negros em uma narrativa de afeto, cotidiano e construção de futuro."
+  ],
+  folder:"filme_Marte_Um"
+},
+{
+  id:"medida-provisoria", title:"Medida Provisória",
+  genre:"Ficção científica e drama distópico", duration:"94 min", durMin:94, fileMin:102,
+  rating:"14",
+  seg:["em","fin"], audience:"Ensino Médio e, mediante avaliação pedagógica, Ensino Fundamental – Anos Finais.",
+  segNote:{fin:"mediante avaliação pedagógica"},
+  synopsis:"Em um Brasil futurista, uma medida governamental determina que cidadãos negros sejam enviados compulsoriamente para países africanos. A decisão desencadeia resistência e conflitos, acompanhando personagens que precisam enfrentar a perseguição e lutar por seus direitos.",
+  justIntro:"Produção particularmente relevante para discutir:",
+  just:[
+    "Racismo institucional.",
+    "Discriminação racial.",
+    "Autoritarismo.",
+    "Direitos humanos.",
+    "Identidade e resistência.",
+    "Sua narrativa distópica permite refletir sobre problemas históricos e sociais a partir de uma situação fictícia."
+  ],
+  folder:"filme_Medida_Provisória"
+},
+{
+  id:"selma", title:"Selma: Uma Luta pela Igualdade",
+  genre:"Drama histórico e biográfico", duration:"128 min", durMin:128, fileMin:128,
+  rating:"14",
+  seg:["em","fin"], audience:"Ensino Médio e Ensino Fundamental – Anos Finais, respeitando a classificação indicativa.",
+  synopsis:"Retrata a luta pelos direitos civis da população negra nos Estados Unidos, especialmente a mobilização liderada por Martin Luther King Jr. em Selma, Alabama, em 1965, pela garantia do direito ao voto e contra a segregação racial.",
+  justIntro:"Possibilita compreender:",
+  just:[
+    "A história dos movimentos negros.",
+    "A luta por igualdade de direitos.",
+    "A resistência coletiva.",
+    "A importância da participação política.",
+    "Comparações entre o movimento pelos direitos civis nos Estados Unidos e a história da luta antirracista no Brasil."
+  ],
+  folder:"filme_Selma_Uma_Luta_pela_Igualdade"
+},
+{
+  id:"m8", title:"M8 – Quando a Morte Socorre a Vida",
+  genre:"Drama e suspense", origin:"Nacional", duration:"84 min", durMin:84, fileMin:84,
+  rating:"14",
+  seg:["em","fin"], audience:"Ensino Médio e Anos Finais, observada a classificação.",
+  synopsis:"Maurício é um jovem negro que ingressa em uma universidade de Medicina. Durante as aulas de anatomia, conhece o corpo identificado como M8, que será utilizado nos estudos da turma. A experiência desperta questionamentos sobre identidade, desigualdade racial e a invisibilidade da população negra.",
+  justIntro:"Excelente para discutir:",
+  just:[
+    "Racismo estrutural.",
+    "Representatividade no ensino superior.",
+    "Desigualdade de oportunidades.",
+    "Valorização da vida.",
+    "A presença negra em espaços historicamente marcados pela exclusão."
+  ],
+  folder:"filme_M8_Quando_a_Morte_Socorre_a_Vida"
+},
+{
+  id:"o-odio-que-voce-semeia", title:"O Ódio que Você Semeia",
+  genre:"Drama", year:"2018", audio:"Dublado", duration:"133 min", durMin:133, fileMin:133,
+  rating:"14",
+  seg:["em"], audience:"Ensino Médio, com atenção aos conteúdos de violência e linguagem.",
+  warn:"Atenção aos conteúdos de violência e linguagem.",
+  synopsis:"Starr Carter é uma adolescente negra que vive entre dois mundos: seu bairro, predominantemente negro, e uma escola particular frequentada majoritariamente por estudantes brancos. Sua vida muda completamente quando presencia o assassinato de seu amigo de infância por um policial. Diante da situação, precisa decidir como enfrentar as injustiças e defender a verdade.",
+  justIntro:"Permite trabalhar:",
+  just:[
+    "Racismo institucional.",
+    "Violência racial.",
+    "Desigualdade social.",
+    "Direitos humanos.",
+    "Juventude negra.",
+    "Mobilização social.",
+    "Obra especialmente interessante para debates críticos com estudantes do Ensino Médio."
+  ],
+  folder:"filme_O_Ódio_que_Você_Semeia"
+},
+{
+  id:"soul", title:"Soul – Uma Aventura com Alma",
+  genre:"Animação / Aventura / Família", duration:"1h40", durMin:100, fileMin:100,
+  rating:"L",
+  seg:["ini","fin","em"], audience:"Adequado para todos os anos.",
+  synopsis:"Joe Gardner é um professor de música negro que sonha em se tornar um grande músico de jazz. Após um acontecimento inesperado, ele embarca em uma jornada que o leva a refletir sobre seus sonhos, sua identidade e o verdadeiro significado da vida.",
+  justIntro:"",
+  just:[
+    "Apresenta um protagonista negro em uma animação de grande alcance.",
+    "Valoriza a cultura afro-americana por meio do jazz e de suas referências musicais.",
+    "Permite discutir identidade, pertencimento, sonhos e representatividade.",
+    "Abre espaço para abordar a contribuição da população negra para a música e a cultura."
+  ],
+  tip:"Explorar a história do jazz, suas raízes afro-americanas e a importância da cultura negra na construção da música contemporânea.",
+  folder:"filme_Soul_Uma_Aventura_com_a_alma"
+},
+{
+  id:"o-xadrez-das-cores", title:"O Xadrez das Cores",
+  genre:"Curta-metragem de ficção", duration:"22 min", durMin:22, fileMin:21,
+  rating:"14", ratingNote:"Consultar a versão de exibição; há registro de 14 anos.",
+  seg:["fin","em"], audience:"Ensino Fundamental – Anos Finais e Ensino Médio, respeitando a classificação indicativa.",
+  synopsis:"Cida, uma mulher negra, trabalha na casa de uma senhora idosa que apresenta comportamentos racistas. A convivência entre as duas evidencia situações de preconceito e discriminação.",
+  justIntro:"Excelente para trabalhar:",
+  just:[
+    "O racismo cotidiano.",
+    "A naturalização de atitudes preconceituosas.",
+    "A dignidade humana.",
+    "As relações de poder.",
+    "Sua curta duração facilita a realização de debates após a exibição."
+  ],
+  folder:"filme_O_Xadrez_das_Cores"
+},
+{
+  id:"pantera-negra", title:"Pantera Negra",
+  genre:"Ação / Aventura / Ficção científica", duration:"2h18", durMin:138, fileMin:135,
+  rating:"14",
+  seg:["fin"], audience:"8º e 9º anos do Ensino Fundamental.",
+  segNote:{fin:"8º e 9º anos"},
+  synopsis:"Após a morte de seu pai, T'Challa retorna a Wakanda, uma nação africana fictícia, tecnologicamente avançada e preservada do domínio colonial, para assumir o trono. Entretanto, o surgimento de um antigo inimigo coloca em risco a estabilidade do reino e leva o novo rei a enfrentar conflitos relacionados à liderança, à identidade, à tradição e ao futuro de seu povo.",
+  justIntro:"O filme apresenta uma representação positiva da população negra, colocando personagens africanos no centro de uma narrativa de protagonismo, inteligência, liderança e desenvolvimento tecnológico. Permite explorar:",
+  just:[
+    "A valorização da identidade, da ancestralidade e da cultura africana.",
+    "A representatividade negra no cinema e na sociedade.",
+    "A diversidade cultural e histórica dos povos africanos.",
+    "O protagonismo de personagens negros em posições de liderança e poder.",
+    "Questões relacionadas ao colonialismo, à desigualdade e à responsabilidade social."
+  ],
+  tip:"Promover uma discussão sobre a representação da África no cinema, comparando estereótipos historicamente construídos com a sociedade fictícia apresentada em Wakanda.",
+  folder:"Pantera_Negra"
+},
+{
+  id:"a-procura-da-felicidade", title:"À Procura da Felicidade",
+  genre:"Drama / Biografia", year:"2006", audio:"Dublado", duration:"1h58", durMin:118, fileMin:118,
+  rating:"10",
+  seg:["fin"], audience:"6º ao 9º ano do Ensino Fundamental.",
+  segNote:{fin:"6º ao 9º ano"},
+  synopsis:"Baseado na história real de Chris Gardner, o filme acompanha a trajetória de um pai negro que enfrenta dificuldades financeiras, instabilidade profissional e problemas familiares enquanto luta para proporcionar melhores condições de vida ao seu filho. Mesmo diante de situações extremamente difíceis, Chris busca uma oportunidade profissional capaz de transformar o futuro dos dois.",
+  justIntro:"A obra permite refletir sobre desigualdade social, oportunidades, dignidade humana e os desafios enfrentados por pessoas em situação de vulnerabilidade. Também contribui para discutir:",
+  just:[
+    "A importância da educação e da qualificação profissional.",
+    "A desigualdade socioeconômica e seus impactos na vida das famílias.",
+    "O racismo estrutural e as barreiras sociais enfrentadas pela população negra.",
+    "A importância dos vínculos familiares, do cuidado e da responsabilidade.",
+    "A persistência diante das dificuldades e a construção de projetos de vida."
+  ],
+  tip:"Discutir como as desigualdades sociais podem limitar oportunidades e como fatores como educação, acesso ao trabalho e condições econômicas influenciam a trajetória das pessoas.",
+  folder:"filme_A_Procura_da_ Felicidade"
+}
+];
+
+/* ===================== LÓGICA ===================== */
+const $ = s => document.querySelector(s);
+const SEG = {ini:["EF Anos Iniciais","t-ini"], fin:["EF Anos Finais","t-fin"], em:["Ensino Médio","t-em"]};
+const MISSING = '<span class="missing">⚠️ Informação não disponibilizada</span>';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtMin = m => m >= 60 ? `${Math.floor(m/60)}h${String(m%60).padStart(2,"0")}` : `${m} min`;
+const ratingLabel = r => r === "L" ? "Livre" : `${r} anos`;
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const segTags = f => ["ini","fin","em"].filter(k => f.seg.includes(k)).map(k => `<span class="tag ${SEG[k][1]}">${SEG[k][0]}</span>`).join("");
+
+$("#driveBtn").href = DRIVE_URL;
+
+// estatísticas
+(() => {
+  const shortest = Math.min(...FILMS.map(f=>f.durMin));
+  $("#stats").innerHTML = `
+    <div class="stat"><b>${FILMS.length}</b><small>filmes</small></div>
+    <div class="stat"><b>${FILMS.filter(f=>f.seg.includes("ini")).length}</b><small>para Anos Iniciais</small></div>
+    <div class="stat"><b>${FILMS.filter(f=>f.seg.includes("fin")).length}</b><small>para Anos Finais</small></div>
+    <div class="stat"><b>${FILMS.filter(f=>f.seg.includes("em")).length}</b><small>para Ensino Médio</small></div>
+    <div class="stat"><b>${shortest} min</b><small>opção mais curta</small></div>`;
+})();
+
+// cards
+$("#grid").innerHTML = FILMS.map((f,i) => `
+  <article class="card" data-id="${f.id}" style="transition-delay:${(i%4)*70}ms">
+    <div class="poster">
+      <img src="img/${f.id}.jpg" alt="Cartaz do filme ${esc(f.title)}" loading="${i<4?"eager":"lazy"}" width="480" height="720">
+      <span class="rating r-${f.rating}" title="Classificação: ${ratingLabel(f.rating)}${f.ratingNote?" (a confirmar)":""}">${f.rating}${f.ratingNote?"*":""}</span>
+      ${f.best?'<span class="ribbon">Melhor escolha</span>':""}
+      <span class="dur">⏱ ${esc(f.duration)}</span>
+    </div>
+    <div class="body">
+      <h3>${esc(f.title)}</h3>
+      <div class="genre">${esc(f.genre)}${f.year?` · ${f.year}`:""}</div>
+      <div class="tags">${segTags(f)}</div>
+      <p class="syn">${esc(f.synopsis)}</p>
+      <span class="more">Ver detalhes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <button class="stretch" aria-label="Ver detalhes de ${esc(f.title)}"></button>
+  </article>`).join("");
+
+// animação de entrada
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}), {threshold:.08, rootMargin:"0px 0px -30px 0px"}) : null;
+document.querySelectorAll(".card").forEach(c => io ? io.observe(c) : c.classList.add("in"));
+
+// filtros
+const state = {seg:"all", cls:"all", dur:"all", q:""};
+function apply(){
+  const q = norm(state.q.trim());
+  let n = 0;
+  FILMS.forEach(f => {
+    const hay = norm([f.title,f.genre,f.synopsis,f.justIntro,...f.just,f.tip||"",f.audience].join(" "));
+    const ok =
+      (state.seg==="all" || f.seg.includes(state.seg)) &&
+      (state.cls==="all" || f.rating===state.cls) &&
+      (state.dur==="all" || (state.dur==="short" && f.durMin<=30) || (state.dur==="mid" && f.durMin>30 && f.durMin<=105) || (state.dur==="long" && f.durMin>105)) &&
+      (!q || q.split(/\s+/).every(w => hay.includes(w)));
+    const el = document.querySelector(`.card[data-id="${f.id}"]`);
+    el.classList.toggle("hide", !ok);
+    if (ok) n++;
+  });
+  $("#count").textContent = n === FILMS.length ? `Mostrando todos os ${n} filmes` : `${n} de ${FILMS.length} filmes`;
+  $("#empty").classList.toggle("show", n===0);
+  const dirty = state.seg!=="all"||state.cls!=="all"||state.dur!=="all"||state.q;
+  $("#reset").hidden = !dirty;
+  $("#clearQ").classList.toggle("show", !!state.q);
+}
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  state[b.dataset.f] = b.dataset.v;
+  document.querySelectorAll(`.chip[data-f="${b.dataset.f}"]`).forEach(x => x.setAttribute("aria-pressed", x===b));
+  apply();
+}));
+$("#q").addEventListener("input", e => { state.q = e.target.value; apply(); });
+$("#clearQ").addEventListener("click", () => { $("#q").value=""; state.q=""; apply(); $("#q").focus(); });
+function resetAll(){
+  Object.assign(state,{seg:"all",cls:"all",dur:"all",q:""}); $("#q").value="";
+  document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.v==="all"));
+  apply();
+}
+$("#reset").addEventListener("click", resetAll);
+apply();
+
+// detalhes
+const hist = (fn, ...a) => { try { history[fn](...a); } catch(_) {} };
+let lastFocus = null, current = null;
+function detailHTML(f){
+  const segBlock = ["ini","fin","em"].filter(k=>f.seg.includes(k)).map(k =>
+    `<span class="tag ${SEG[k][1]}">${SEG[k][0]}${f.segNote&&f.segNote[k]?` · ${esc(f.segNote[k])}`:""}</span>`).join("");
+  const diff = Math.abs(f.fileMin - f.durMin) >= 2;
+  const info = [
+    ["Gênero", esc(f.genre)],
+    f.year ? ["Ano", f.year] : null,
+    f.origin ? ["Produção", "Nacional (brasileira)"] : null,
+    f.audio ? ["Áudio do arquivo", f.audio] : null,
+    ["Arquivo na pasta", `${fmtMin(f.fileMin)}${diff?` <span style="color:var(--muted)">(difere da duração informada: ${esc(f.duration)})</span>`:""}`],
+    ["Pasta no OneDrive", `<code class="folder">${esc(f.folder)}</code>`]
+  ].filter(Boolean).map(([k,v]) => `<li><span>${k}</span><span>${v}</span></li>`).join("");
+  return `
+  <div class="detail">
+    <div class="dposter"><img src="img/${f.id}.jpg" alt="Cartaz do filme ${esc(f.title)}"></div>
+    <div>
+      ${f.best?'<span class="best">★ Melhor escolha geral</span>':""}
+      <h2 id="dTitle">${esc(f.title)}</h2>
+      <div class="genre">${esc(f.genre)}${f.year?` · ${f.year}`:""}</div>
+
+      <div class="facts">
+        <div class="fact"><small>Duração</small><b>⏱ ${esc(f.duration)}</b>${diff?`<em>Arquivo: ${fmtMin(f.fileMin)}</em>`:""}</div>
+        <div class="fact"><small>Classificação</small><b><span class="rating r-${f.rating}">${f.rating}</span>${ratingLabel(f.rating)}${f.ratingNote?" *":""}</b>${f.ratingNote?`<em>* ${esc(f.ratingNote)}</em>`:""}</div>
+      </div>
+
+      <div class="sec"><h4>Público-alvo</h4>
+        <div class="audience"><div class="tags">${segBlock}</div><p>${esc(f.audience)}</p></div>
+        ${f.warn?`<div class="warn">⚠️ ${esc(f.warn)}</div>`:""}
+      </div>
+
+      <div class="sec"><h4>Sinopse</h4><p>${esc(f.synopsis)}</p></div>
+
+      <div class="sec"><h4>Justificativa pedagógica</h4>
+        ${f.justIntro?`<p style="margin-bottom:10px">${esc(f.justIntro)}</p>`:""}
+        <ul class="points">${f.just.map(j=>`<li>${esc(j)}</li>`).join("")}</ul>
+      </div>
+
+      ${f.tip?`<div class="sec"><h4>Sugestão de abordagem</h4><div class="tip">💡 ${esc(f.tip)}</div></div>`:""}
+
+      <div class="sec"><h4>Outras informações</h4><ul class="info-list">${info}</ul></div>
+
+      <div class="actions">
+        <a class="btn btn-gold" href="${DRIVE_URL}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          Abrir OneDrive
+        </a>
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`🎬 ${f.title} (${f.duration} · ${ratingLabel(f.rating)})\nCatálogo da Semana da Consciência Negra – SESI 407:\n${location.href.split("#")[0]}#${f.id}`)}">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-3.3-1.1-5.5-4.4-5.6-4.6-.2-.2-1.3-1.7-1.3-3.3s.8-2.3 1.1-2.7c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg>
+          Compartilhar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>`;
+}
+function openFilm(id, push=true){
+  const f = FILMS.find(x=>x.id===id); if(!f) return;
+  current = f; lastFocus = document.activeElement;
+  $("#dBody").innerHTML = detailHTML(f);
+  $("#sheet").scrollTop = 0;
+  $("#overlay").classList.add("open"); $("#sheet").classList.add("open");
+  document.body.classList.add("lock");
+  if (push) hist("pushState", {film:id}, "", "#"+id);
+  setTimeout(()=>$("#dClose").focus({preventScroll:true}), 50);
+}
+function closeFilm(fromPop=false){
+  if(!current) return;
+  $("#overlay").classList.remove("open"); $("#sheet").classList.remove("open");
+  document.body.classList.remove("lock"); current = null;
+  if (!fromPop && location.hash) hist("pushState", {}, "", location.pathname + location.search);
+  if (lastFocus) lastFocus.focus({preventScroll:true});
+}
+document.querySelectorAll(".card .stretch").forEach(b => b.addEventListener("click", () => openFilm(b.closest(".card").dataset.id)));
+$("#dClose").addEventListener("click", ()=>closeFilm());
+$("#overlay").addEventListener("click", ()=>closeFilm());
+document.addEventListener("keydown", e => { if(e.key==="Escape") closeFilm(); });
+window.addEventListener("popstate", () => {
+  const id = location.hash.slice(1);
+  if (FILMS.some(f=>f.id===id)) openFilm(id,false); else closeFilm(true);
+});
+$("#dShare").addEventListener("click", async () => {
+  const url = location.href.split("#")[0] + "#" + current.id;
+  try {
+    if (navigator.share) { await navigator.share({title:current.title, url}); return; }
+    await navigator.clipboard.writeText(url); toast("Link do filme copiado!");
+  } catch(_) {}
+});
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),2200); }
+
+// arrastar para fechar (celular)
+(() => {
+  const sh = $("#sheet"); let y0=null, dy=0;
+  sh.addEventListener("touchstart", e => { if (sh.scrollTop<=0) { y0=e.touches[0].clientY; dy=0; } }, {passive:true});
+  sh.addEventListener("touchmove", e => { if(y0===null) return; dy=e.touches[0].clientY-y0;
+    if (dy>0 && window.innerWidth<=720){ sh.style.transition="none"; sh.style.transform=`translateY(${dy}px)`; } }, {passive:true});
+  sh.addEventListener("touchend", () => { if(y0===null) return; sh.style.transition=""; sh.style.transform="";
+    if (dy>110) closeFilm(); y0=null; });
+})();
+
+// link direto para um filme (#id)
+(() => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (!FILMS.some(f=>f.id===id)) return;
+  hist("replaceState", {}, "", location.pathname + location.search);
+  openFilm(id);
+})();
+
+// voltar ao topo
+window.addEventListener("scroll", () => $("#toTop").classList.toggle("show", scrollY > 700), {passive:true});
+$("#toTop").addEventListener("click", () => scrollTo({top:0, behavior:"smooth"}));
+</script>
+</body>
+</html>
